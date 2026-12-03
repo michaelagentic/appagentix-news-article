@@ -1,0 +1,16 @@
+title: Appagentix News & Articles
+description: Practical articles on mobile app development, app strategy and product engineering from the Appagentix team.
+author: Appagentix
+url: "https://michaelagentic.github.io"
+baseurl: "/appagentix-news-article"
+theme: minima
+permalink: /:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+minima:
+  social_links:
+    - { platform: linkedin, user_url: "https://www.linkedin.com/company/appagentix" }
+    - { platform: x, user_url: "https://x.com/appagentix" }
+    - { platform: youtube, user_url: "https://www.youtube.com/@appagentix" }
